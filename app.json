@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "expo-router-protected-focus-repro",
+    "slug": "expo-router-protected-focus-repro",
+    "version": "1.0.0",
+    "scheme": "protectedfocusrepro",
+    "ios": {
+      "bundleIdentifier": "com.example.protectedfocusrepro"
+    },
+    "plugins": ["expo-router"]
+  }
+}
